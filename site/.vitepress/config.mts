@@ -105,6 +105,7 @@ export default defineConfig({
     },
 
     socialLinks: [
+      { icon: 'x', link: 'https://x.com/riba2534' },
       { icon: 'github', link: 'https://github.com/riba2534/cz_memoirs' },
     ],
 
